@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <button onclick="logoutUser()">Logout</button>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="loginPage" class="login-container">
+    <h1>ConnectMe ❤️</h1>
+    <h2>Welcome Back!</h2>
+    <p>Login to continue</p>
+
+    <input type="text" id="loginUsername"
+        placeholder="Enter Username">
+
+    <input type="password" id="loginPassword"
+        placeholder="Enter Password">
+
+    <button onclick="loginUser()">Login</button>
+
+    <p>Don't have an account?
+        <button onclick="showRegister()">Register</button>
+    </p>
+</section>
+<section id="registerPage" class="login-container" style="display:none;">
+    <h1>ConnectMe ❤️</h1>
+    <h2>Create Account</h2>
+    <p>Join our community!</p>
+
+    <input type="text" id="regUsername"
+        placeholder="Enter Username">
+
+    <input type="email" id="regEmail"
+        placeholder="Enter Email">
+
+    <input type="password" id="regPassword"
+        placeholder="Create Password">
+
+    <button onclick="registerUser()">Register</button>
+
+    <p>Already have an account?</p>
+    <button onclick="showLogin()">Back to Login</button>
+</section>
+    <header>
+        <h1>ConnectMe</h1>
+        <p>Share your moments with the world!</p>
+    </header>
+
+    <main>
+        <section class="profile">
+            <button onclick="followUser()" id="followBtn">
+    + Follow
+</button>
+<p>👥 Followers: <span id="followerCount">0</span></p>
+    <h2>👤 My Profile</h2>
+    <h3 id="userName">Welcome, User!</h3>
+    <p>ConnectMe Member</p>
+    <button onclick="editProfile()">Edit Profile</button>
+</section>
+        <section class="create-post">
+            <h2>Create a Post</h2>
+            <textarea id="postText" placeholder="What's on your mind?"></textarea>
+            <input type="file" id="postImage" accept="image/*">
+            <button onclick="createPost()">Share Post</button>
+        </section>
+
+        <section>
+            <h2>Recent Posts</h2>
+            <div id="posts">
+                <p>No posts yet. Be the first to share!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

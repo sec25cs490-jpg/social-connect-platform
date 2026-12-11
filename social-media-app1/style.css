@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background: #4267B2;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.create-post {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: none;
+    font-size: 16px;
+}
+
+button {
+    background: #4267B2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #29487d;
+}
+
+#posts {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 80px;
+}.post {
+    background: #ffffff;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #ddd;
+}
+
+.post p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.post button {
+    background: #e84362;
+    padding: 8px 15px;
+}
+
+.post button:hover {
+    background: #c72e4b;
+}.profile {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.profile h2 {
+    color: #4267B2;
+}
+
+.profile h3 {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.profile p {
+    color: #777;
+    margin-bottom: 10px;
+}.login-container {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    margin: 70px auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px #ccc;
+}
+
+.login-container h1 {
+    color: #4267B2;
+    margin-bottom: 15px;
+}
+
+.login-container h2 {
+    margin-bottom: 10px;
+}
+
+.login-container p {
+    margin: 15px 0;
+    color: #666;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 12px;
+}
